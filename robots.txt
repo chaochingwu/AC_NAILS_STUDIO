@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chaochingwu.github.io/AC_NAILS_STUDIO/sitemap.xml
