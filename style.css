@@ -350,3 +350,44 @@ h2 { font-size: clamp(34px, 4vw, 58px); }
   align-items: center;
   gap: 12px;
   padding: 18px 22px;
+
+/* ===== 精簡每一頁底部的重複聯絡資訊 ===== */
+
+/* 1. 內頁（作品集、價目、須知等）隱藏重複的「LINE 預約大橫幅」，只留首頁有 */
+body:not(.page-home) .band-invitation {
+  display: none !important;
+}
+
+/* 2. 把原本占三大欄的肥大頁尾，精簡成韓系極簡單列 */
+.footer-main {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 28px !important;
+}
+
+/* 隱藏頁尾重複的網站地圖連結與重複預約大按鈕（上方導覽列已經有了） */
+.footer-main > div:nth-child(2),
+.footer-main .button {
+  display: none !important;
+}
+
+.footer-main .wordmark {
+  margin-bottom: 4px !important;
+}
+
+.footer-main > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.footer-main > div:last-child .eyebrow {
+  display: none !important;
+}
+
+.footer-main > div:last-child p {
+  margin: 0 !important;
+}
