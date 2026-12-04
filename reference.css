@@ -254,3 +254,13 @@ html {
  .reference-home .reference-hero { min-height: clamp(320px, 95vw, 420px); }
  .reference-home .reference-portrait img { object-position: center 38%; }
 }
+
+/* R06.14 warm gradient surfaces and rounded photography */
+body, body.reference-home {background:linear-gradient(135deg,#fffdfa 0%,#f8f3ec 48%,#eee2d6 100%);}
+.reference-header {background:linear-gradient(110deg,#fffdfa,#f0e7dd);}
+main .intro {background:linear-gradient(115deg,#f9f3ec,#e9d9ca);}
+.reference-feature,.reference-services,.social-contact {background:linear-gradient(120deg,#fffdfa,#f3e9df);}
+main .rate,main .steps article,main .price-grid article {background:linear-gradient(135deg,#fffdfa,#eee2d6);}
+main .split>img,main .tile img,main .editorial img,main .feature-group img,main .feature-group a,dialog img {border-radius:16px;}
+main .split>img[src="nail_20.jpg"] {filter:brightness(1.23) contrast(1.04);object-fit:cover;}
+main .feature-group a,main .feature-group img {border-radius:16px!important;}
