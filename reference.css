@@ -217,27 +217,29 @@ html {
   .copyright { padding-bottom: 22px !important; }
 }
 
-/* R06.3: compact mobile homepage; desktop unchanged */
+
+/* R06.4: soft photographic overlay and discreet mobile actions */
 @media (max-width: 700px) {
   .reference-home .reference-header-inner { min-height: 64px; padding-inline: 18px; gap: 12px; }
   .reference-home .reference-brand .brand-script { font-size: 43px; }
   .reference-home .reference-brand .brand-studio { font-size: 8px; margin-top: 5px; }
   .reference-home .reference-header #menu.reference-menu { width: 44px; gap: 5px; }
   .reference-home .reference-menu span { width: 27px; }
-  .reference-home .reference-hero { min-height: 0; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; background: #f2eae3; }
-  .reference-home .reference-portrait { position: relative; inset: auto; grid-column: 2; grid-row: 1; z-index: 0; min-width: 0; mask-image: none; }
-  .reference-home .reference-portrait img { position: absolute; inset: 0; object-fit: cover; object-position: 60% center; }
-  .reference-home .reference-hero::after { display: none; }
-  .reference-home .reference-copy { grid-column: 1; grid-row: 1; width: auto; min-width: 0; padding: 25px 8px 25px 16px; align-self: center; }
-  .reference-home .reference-copy .reference-kicker { font-size: 9px; letter-spacing: .12em; }
-  .reference-home .reference-copy h1 { font-size: clamp(23px, 6.5vw, 38px); letter-spacing: 0; margin: 10px 0; font-style: normal; }
-  .reference-home .reference-copy h1::after { margin-top: 10px; width: 28px; }
-  .reference-home .reference-copy .reference-subtitle { font-size: 12px; letter-spacing: 0; line-height: 1.6; }
-  .reference-home .reference-book { font-size: 14px; margin-top: 12px; padding: 8px 12px; white-space: nowrap; gap: 6px; }
+  .reference-home .reference-hero { min-height: clamp(270px, 78vw, 340px); align-items: center; }
+  .reference-home .reference-portrait { inset: 0 0 0 18%; mask-image: linear-gradient(90deg, transparent, #000 25%); }
+  .reference-home .reference-portrait img { object-position: 58% center; }
+  .reference-home .reference-hero::after { display: block; background: linear-gradient(90deg,#f2eae3 0%,#f2eae3e8 23%,#f2eae39c 55%,#f2eae318 100%); }
+  .reference-home .reference-copy { width: 100%; padding: 20px 18px; }
+  .reference-home .reference-copy .reference-kicker { font-size: 10px; letter-spacing: .18em; }
+  .reference-home .reference-copy h1 { font-size: clamp(27px, 7.4vw, 38px); margin: 10px 0; }
+  .reference-home .reference-copy h1::after { margin-top: 10px; width: 30px; }
+  .reference-home .reference-copy .reference-subtitle { font-size: 12px; line-height: 1.65; }
+  .reference-home .reference-book { font-size: 14px; margin-top: 12px; padding: 7px 16px; min-height: 44px; background: #807264; }
   .reference-home .reference-services { padding-block: 14px; }
   .reference-home .reference-services a { font-size: 12px; }
-  .reference-home .quick { display: flex; align-items: center; gap: 8px; padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); border-radius: 14px 14px 0 0; }
-  .reference-home .quick > a { display: flex; flex: 1 1 0; align-items: center; justify-content: center; height: 44px; min-height: 44px; min-width: 0; padding: 0 8px; font-size: 14px; line-height: 1; white-space: nowrap; }
-  .reference-home .quick > a img { width: 22px; height: 22px; flex: none; }
-  body.reference-home { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+  .reference-home .quick { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 4px 16px calc(4px + env(safe-area-inset-bottom)); border-radius: 0; background: #f8f5f1e8; border-top: 1px solid #ded9d3; }
+  .reference-home .quick > a { display: flex; flex: 0 1 138px; align-items: center; justify-content: center; height: 44px; min-height: 44px; min-width: 0; padding: 0 10px; font-size: 12px; font-weight: 400; line-height: 1; white-space: nowrap; position: relative; isolation: isolate; border: 0; background: transparent; color: #66584c; border-radius: 0; }
+  .reference-home .quick > a::before { content: ""; position: absolute; inset: 4px 0; border: 1px solid #d4c8bc; border-radius: 18px; background: #f9f7f4; z-index: -1; }
+  .reference-home .quick > a img { width: 17px; height: 17px; flex: none; }
+  body.reference-home { padding-bottom: calc(52px + env(safe-area-inset-bottom)); }
 }
